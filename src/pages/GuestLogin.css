@@ -1,0 +1,91 @@
+/* Guest Log in - Figma node 192-207, 736-891 */
+/* https://www.figma.com/design/mCTmyhf7gsD3juWiEY03Dz/IS-SYSTEM-PROJECT?node-id=192-207 */
+/* https://www.figma.com/design/mCTmyhf7gsD3juWiEY03Dz/IS-SYSTEM-PROJECT?node-id=736-891 */
+
+.guest-login-page .auth-container {
+  min-height: 774px;
+  max-width: 1113px;
+}
+
+.guest-login-page .auth-form-panel {
+  padding: 2rem 3rem;
+}
+
+.guest-login-page .auth-title {
+  font-family: var(--font-montserrat);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 43px;
+  color: #E6E6E6;
+  margin-bottom: 2rem;
+}
+
+.guest-login-page .auth-subtitle-text {
+  font-family: var(--font-urbanist, var(--font-inter));
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px;
+  color: #FFFFFF;
+  margin-bottom: 1.5rem;
+}
+
+.guest-login-page .form-label {
+  color: #E6E6E6;
+}
+
+.guest-login-page .form-input {
+  height: 64px;
+  max-width: 419px;
+  background: #D9D9D9;
+  border: 1px solid #675858;
+}
+
+.guest-login-page .guest-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  max-width: 419px;
+}
+
+.guest-login-page .guest-buttons .btn-secondary {
+  flex: 1;
+  max-width: 207px;
+  height: 55px;
+  border: 1px solid #E6E6E6;
+  border-radius: 12px;
+  color: #FFFFFF;
+  background: transparent;
+  font-size: 28px;
+  line-height: 34px;
+}
+
+.guest-login-page .guest-buttons .btn-primary {
+  flex: 1;
+  max-width: 209px;
+  height: 55px;
+  background: #0098EF;
+  border-radius: 12px;
+  color: #FFFFFF;
+  font-size: 28px;
+  line-height: 34px;
+}
+
+.guest-login-page .guest-buttons .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 600px) {
+  .guest-login-page .auth-form-panel {
+    padding: 1.5rem 1.25rem;
+  }
+  .guest-login-page .form-input {
+    max-width: 100%;
+  }
+  .guest-login-page .guest-buttons {
+    flex-direction: column;
+    max-width: 100%;
+  }
+  .guest-login-page .guest-buttons .btn {
+    max-width: 100%;
+  }
+}

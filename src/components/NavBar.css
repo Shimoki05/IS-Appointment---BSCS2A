@@ -1,0 +1,100 @@
+/* Figma: nav bar - Head Menu */
+.app-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.64);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-logo {
+  width: 68px;
+  height: 67px;
+  background: var(--nc-blue);
+  border-radius: 8px;
+}
+
+.navbar-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.navbar-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.navbar-title-line {
+  height: 1px;
+  background: var(--text-dark);
+}
+
+.navbar-title {
+  font-size: 25px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--primary-blue);
+}
+
+.navbar-notifications,
+.navbar-user {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-dark);
+}
+
+.navbar-divider {
+  height: 1px;
+  background: white;
+}
+
+@media (max-width: 768px) {
+  .navbar-panel {
+    padding: 0.75rem 1rem;
+  }
+  .navbar-logo {
+    width: 48px;
+    height: 48px;
+  }
+  .navbar-title {
+    font-size: 18px;
+  }
+}

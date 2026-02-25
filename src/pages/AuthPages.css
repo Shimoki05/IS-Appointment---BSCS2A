@@ -1,0 +1,80 @@
+.auth-form {
+  max-width: 419px;
+  width: 100%;
+}
+
+.auth-title {
+  font-family: var(--font-montserrat);
+  font-weight: 700;
+  font-size: 36px;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+}
+
+.form-actions {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.form-actions .auth-link {
+  display: block;
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--link-blue);
+  margin-bottom: 1rem;
+  text-decoration: none;
+}
+
+.form-actions .auth-link:hover {
+  text-decoration: underline;
+}
+
+.form-actions .btn {
+  width: 100%;
+}
+
+.auth-footer {
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-dark);
+}
+
+.auth-footer a {
+  color: var(--link-blue);
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.w-full {
+  width: 100%;
+}
+
+/* Shared small subtitle for recovery / guest copy */
+.auth-subtitle-text {
+  font-family: var(--font-inter);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--text-dark);
+  margin-bottom: 1.25rem;
+}
+
+.auth-error {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--danger);
+  font-size: 14px;
+}
+
+.link-button {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: var(--link-blue);
+  cursor: pointer;
+}
